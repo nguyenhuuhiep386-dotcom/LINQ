@@ -1,0 +1,14 @@
+D:\225_TL\LTC#\LINQ\Bai10\bin\Debug\net8.0\Bai10.exe
+D:\225_TL\LTC#\LINQ\Bai10\bin\Debug\net8.0\Bai10.deps.json
+D:\225_TL\LTC#\LINQ\Bai10\bin\Debug\net8.0\Bai10.runtimeconfig.json
+D:\225_TL\LTC#\LINQ\Bai10\bin\Debug\net8.0\Bai10.dll
+D:\225_TL\LTC#\LINQ\Bai10\bin\Debug\net8.0\Bai10.pdb
+D:\225_TL\LTC#\LINQ\Bai10\obj\Debug\net8.0\Bai10.GeneratedMSBuildEditorConfig.editorconfig
+D:\225_TL\LTC#\LINQ\Bai10\obj\Debug\net8.0\Bai10.AssemblyInfoInputs.cache
+D:\225_TL\LTC#\LINQ\Bai10\obj\Debug\net8.0\Bai10.AssemblyInfo.cs
+D:\225_TL\LTC#\LINQ\Bai10\obj\Debug\net8.0\Bai10.csproj.CoreCompileInputs.cache
+D:\225_TL\LTC#\LINQ\Bai10\obj\Debug\net8.0\Bai10.dll
+D:\225_TL\LTC#\LINQ\Bai10\obj\Debug\net8.0\refint\Bai10.dll
+D:\225_TL\LTC#\LINQ\Bai10\obj\Debug\net8.0\Bai10.pdb
+D:\225_TL\LTC#\LINQ\Bai10\obj\Debug\net8.0\Bai10.genruntimeconfig.cache
+D:\225_TL\LTC#\LINQ\Bai10\obj\Debug\net8.0\ref\Bai10.dll
