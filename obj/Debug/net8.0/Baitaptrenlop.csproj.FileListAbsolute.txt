@@ -1,0 +1,14 @@
+D:\225_TL\LTC#\LINQ\Baitaptrenlop\bin\Debug\net8.0\Baitaptrenlop.exe
+D:\225_TL\LTC#\LINQ\Baitaptrenlop\bin\Debug\net8.0\Baitaptrenlop.deps.json
+D:\225_TL\LTC#\LINQ\Baitaptrenlop\bin\Debug\net8.0\Baitaptrenlop.runtimeconfig.json
+D:\225_TL\LTC#\LINQ\Baitaptrenlop\bin\Debug\net8.0\Baitaptrenlop.dll
+D:\225_TL\LTC#\LINQ\Baitaptrenlop\bin\Debug\net8.0\Baitaptrenlop.pdb
+D:\225_TL\LTC#\LINQ\Baitaptrenlop\obj\Debug\net8.0\Baitaptrenlop.GeneratedMSBuildEditorConfig.editorconfig
+D:\225_TL\LTC#\LINQ\Baitaptrenlop\obj\Debug\net8.0\Baitaptrenlop.AssemblyInfoInputs.cache
+D:\225_TL\LTC#\LINQ\Baitaptrenlop\obj\Debug\net8.0\Baitaptrenlop.AssemblyInfo.cs
+D:\225_TL\LTC#\LINQ\Baitaptrenlop\obj\Debug\net8.0\Baitaptrenlop.csproj.CoreCompileInputs.cache
+D:\225_TL\LTC#\LINQ\Baitaptrenlop\obj\Debug\net8.0\Baitaptrenlop.dll
+D:\225_TL\LTC#\LINQ\Baitaptrenlop\obj\Debug\net8.0\refint\Baitaptrenlop.dll
+D:\225_TL\LTC#\LINQ\Baitaptrenlop\obj\Debug\net8.0\Baitaptrenlop.pdb
+D:\225_TL\LTC#\LINQ\Baitaptrenlop\obj\Debug\net8.0\Baitaptrenlop.genruntimeconfig.cache
+D:\225_TL\LTC#\LINQ\Baitaptrenlop\obj\Debug\net8.0\ref\Baitaptrenlop.dll
