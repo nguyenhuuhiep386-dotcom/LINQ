@@ -1,0 +1,14 @@
+D:\225_TL\LTC#\LINQ\Bai19\bin\Debug\net8.0\Bai19.exe
+D:\225_TL\LTC#\LINQ\Bai19\bin\Debug\net8.0\Bai19.deps.json
+D:\225_TL\LTC#\LINQ\Bai19\bin\Debug\net8.0\Bai19.runtimeconfig.json
+D:\225_TL\LTC#\LINQ\Bai19\bin\Debug\net8.0\Bai19.dll
+D:\225_TL\LTC#\LINQ\Bai19\bin\Debug\net8.0\Bai19.pdb
+D:\225_TL\LTC#\LINQ\Bai19\obj\Debug\net8.0\Bai19.GeneratedMSBuildEditorConfig.editorconfig
+D:\225_TL\LTC#\LINQ\Bai19\obj\Debug\net8.0\Bai19.AssemblyInfoInputs.cache
+D:\225_TL\LTC#\LINQ\Bai19\obj\Debug\net8.0\Bai19.AssemblyInfo.cs
+D:\225_TL\LTC#\LINQ\Bai19\obj\Debug\net8.0\Bai19.csproj.CoreCompileInputs.cache
+D:\225_TL\LTC#\LINQ\Bai19\obj\Debug\net8.0\Bai19.dll
+D:\225_TL\LTC#\LINQ\Bai19\obj\Debug\net8.0\refint\Bai19.dll
+D:\225_TL\LTC#\LINQ\Bai19\obj\Debug\net8.0\Bai19.pdb
+D:\225_TL\LTC#\LINQ\Bai19\obj\Debug\net8.0\Bai19.genruntimeconfig.cache
+D:\225_TL\LTC#\LINQ\Bai19\obj\Debug\net8.0\ref\Bai19.dll
